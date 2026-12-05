@@ -13,4 +13,4 @@
 12	SobolevAnS	4	4	44	55	
 13	SubbotinDR	5	5	244	2254	455
 14	UlyanovaYas	324	2224	3443344	3255	
-15	YartsevDA	255	45	55	455	
+15	YartsevDA	255	45	55	455	4
