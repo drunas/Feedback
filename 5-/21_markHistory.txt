@@ -11,5 +11,5 @@
 10	PakhninAS					
 11	SenkinAV	33	5	55	54	45
 12	SivodedMO	3	4	42	2245	33
-13	SokolovSA					
+13	SokolovSA					4
 14	FedorenkoNF	455	455	3255	2455	45
